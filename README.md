@@ -204,4 +204,3 @@ This project is configured for easy deployment on [Render](https://render.com).
 5. Render will automatically detect the `render.yaml` file and deploy your API as a Web Service.
 6. The `seed.py` script is configured to run on startup to ensure the SQLite database has sample data.
 
-*Note: Since Render's free tier uses ephemeral file systems, SQLite data will reset on new deployments. The environment variables are set up to allow you to easily plug in a managed PostgreSQL `DATABASE_URL` later without code changes.*
